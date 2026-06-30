@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soldier Planner | Profile</title>
+    <link rel="stylesheet" href="./plan.css">
+</head>
+<body>
+
+<header>
+
+    <div class="logo">
+        <h1> Soldier Planner</h1>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="./profile.html">Profile</a></li>
+            <li><a href="./todayschedule.html">Today's Schedule</a></li>
+            <li><a href="./goals.html">Goals</a></li>
+            <li><a href="./events.html">Events</a></li>
+            <li><a href="./progress.html">Progress</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<section class="hero">
+
+    <div class="hero-text">
+        <h2>Welcome Soldier</h2>
+
+        <p>
+            Discipline today. Victory tomorrow.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="features">
+
+<div class="card">
+
+<h3> Profile Picture</h3>
+
+<img src="https://via.placeholder.com/180"
+width="180"
+height="180"
+style="border-radius:50%; display:block; margin:auto;">
+
+<br>
+
+<input type="file" id="profileImage">
+
+</div>
+
+
+<div class="card">
+
+<h3>Personal Information</h3>
+
+<label>Full Name</label>
+
+<input
+type="text"
+id="name"
+value="Taint Tzar">
+
+<br><br>
+
+<label>Age</label>
+
+<input
+type="number"
+id="age"
+value="23">
+
+<br><br>
+
+<label>Course</label>
+
+<input
+type="text"
+id="course"
+value="Software Engineer">
+
+<br><br>
+
+<label>Height</label>
+
+<input
+type="text"
+id="height"
+value="1.25 m">
+
+<br><br>
+
+<label>Weight</label>
+
+<input
+type="text"
+id="weight"
+value="55 kg">
+
+<br><br>
+
+<label>Blood Group</label>
+
+<input
+type="text"
+id="blood"
+value="O Negative">
+
+</div>
+
+<div class="card">
+
+<h3>Military Details</h3>
+
+<label>Rank</label>
+
+<input
+type="text"
+id="rank"
+placeholder="Private">
+
+<br><br>
+
+<label>Unit</label>
+
+<input
+type="text"
+id="unit"
+placeholder="Alpha Company">
+
+<br><br>
+
+<label>Emergency Contact</label>
+
+<input
+type="text"
+id="contact"
+placeholder="+263...">
+
+<br><br>
+
+<label>Email</label>
+
+<input
+type="email"
+id="email"
+placeholder="example@email.com">
+
+</div>
+
+<div class="card">
+
+<h3>Skills</h3>
+
+<p>Leadership</p>
+
+<div class="progress-container">
+<div class="progress-bar"
+style="width:90%">
+90%
+</div>
+</div>
+
+<br>
+
+<p>Fitness</p>
+
+<div class="progress-container">
+<div class="progress-bar"
+style="width:80%">
+80%
+</div>
+</div>
+
+<br>
+
+<p>Coding</p>
+
+<div class="progress-container">
+<div class="progress-bar"
+style="width:65%">
+65%
+</div>
+</div>
+
+</div>
+<div class="card">
+
+<h3>Achievements</h3>
+
+<ul>
+
+<li> Best Recruit</li>
+
+<li> Completed HTML & CSS Bootcamp</li>
+
+<li> 50km Weekly Running Challenge</li>
+
+<li> Coding Challenge Finalist</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>Mission Statement</h3>
+
+<textarea
+rows="8"
+id="mission">
+
+To become one of the best Software Engineers while maintaining discipline, leadership and military excellence.
+
+</textarea>
+
+</div>
+
+<div class="card">
+
+<h3>Current Statistics</h3>
+
+<p>Total Goals</p>
+
+<h2>12</h2>
+
+<br>
+
+<p>Completed Tasks</p>
+
+<h2>96</h2>
+
+<br>
+
+<p>Weekly Progress</p>
+
+<div class="progress-container">
+
+<div
+class="progress-bar"
+style="width:78%;">
+
+78%
+
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h3>Actions</h3>
+
+<button id="saveBtn">
+
+ Save Profile
+
+</button>
+
+<br>
+
+<button id="editBtn">
+
+ Edit Profile
+
+</button>
+
+<br>
+
+<button id="resetBtn">
+
+ Reset Profile
+
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>Quote of the Day</h3>
+
+<p id="quote">
+
+"The pain you feel today becomes the strength you need tomorrow."
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Current Time</h3>
+
+<h2 id="clock">
+
+00:00:00
+
+</h2>
+
+<p id="date">
+
+Loading...
+
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+
+ Soldier Planner
+
+<br>
+
+Aiming High 
+
+</p>
+
+</footer>
+
+<script src="./main.js"></script>
+<script src="./profile.js"></script>
+
+</body>
+</html>

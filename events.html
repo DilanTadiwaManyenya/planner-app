@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soldier Planner | Events</title>
+    <link rel="stylesheet" href="./plan.css">
+</head>
+<body>
+
+<header>
+
+    <div class="logo">
+        <h1> Soldier Planner</h1>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="./profile.html">Profile</a></li>
+            <li><a href="./todayschedule.html">Today's Schedule</a></li>
+            <li><a href="./goals.html">Goals</a></li>
+            <li><a href="./events.html">Events</a></li>
+            <li><a href="./progress.html">Progress</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h2>Events</h2>
+        <p>Plan ahead. Stay prepared.</p>
+    </div>
+</section>
+
+<section class="features">
+
+<!-- Add Event Card -->
+<div class="card">
+
+    <h3>Add New Event</h3>
+
+    <input type="text" id="eventTitle" placeholder="Event title">
+
+    <input type="date" id="eventDate">
+
+    <textarea id="eventDescription" rows="4" placeholder="Event description"></textarea>
+
+    <button id="addEventBtn">Add Event</button>
+
+</div>
+
+<!-- Events List -->
+<div class="card">
+
+    <h3> Upcoming Events</h3>
+
+    <div id="eventsList">
+
+        <!-- Example Event -->
+        <div class="event-item">
+
+            <h4>Inspection Day</h4>
+
+            <p>Month End Evaluation</p>
+
+            <small>Date: 30/06/2026</small>
+
+            <br><br>
+
+            <button class="deleteEvent">Delete</button>
+
+        </div>
+
+        <hr>
+
+        <div class="event-item">
+
+            <h4>Shooting Competition</h4>
+
+            <p>Annual marksmanship challenge</p>
+
+            <small>Date: 06/09/2026</small>
+
+            <br><br>
+
+            <button class="deleteEvent">Delete</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Event Stats -->
+<div class="card">
+
+    <h3> Event Summary</h3>
+
+    <p>Total Events</p>
+    <h2 id="totalEvents">2</h2>
+
+    <br>
+
+    <p>Upcoming This Month</p>
+    <h2 id="monthEvents">1</h2>
+
+    <br>
+
+    <p>Preparation Level</p>
+
+    <div class="progress-container">
+        <div class="progress-bar" id="eventProgress" style="width:60%">
+            60%
+        </div>
+    </div>
+
+</div>
+
+</section>
+
+<footer>
+    <p>
+        Stay ahead. Stay ready.
+    </p>
+</footer>
+
+<script src="./main.js"></script>
+<script src="./events.js"></script>
+
+</body>
+</html>

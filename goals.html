@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soldier Planner | Goals</title>
+    <link rel="stylesheet" href="./plan.css">
+</head>
+<body>
+
+<header>
+
+    <div class="logo">
+        <h1> Soldier Planner</h1>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="./profile.html">Profile</a></li>
+            <li><a href="./todayschedule.html">Today's Schedule</a></li>
+            <li><a href="./goals.html">Goals</a></li>
+            <li><a href="./events.html">Events</a></li>
+            <li><a href="./progress.html">Progress</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h2>Goals</h2>
+        <p>Set it. Track it. Achieve it.</p>
+    </div>
+</section>
+
+<section class="features">
+
+<!-- Add Goal Card -->
+<div class="card">
+
+    <h3> Add New Goal</h3>
+
+    <input type="text" id="goalTitle" placeholder="Goal title">
+
+    <input type="date" id="goalDate">
+
+    <input type="number" id="goalProgress" placeholder="Progress % (0 - 100)">
+
+    <button id="addGoalBtn">Add Goal</button>
+
+</div>
+
+<!-- Goals List -->
+<div class="card">
+
+    <h3> Active Goals</h3>
+
+    <div id="goalsList">
+
+        <!-- Example Goal -->
+        <div class="goal-item">
+
+            <p>Run 100KM in a week</p>
+
+            <div class="progress-container">
+                <div class="progress-bar" style="width:80%">
+                    80%
+                </div>
+            </div>
+
+            <small>Deadline: 07/07/2026</small>
+
+            <br><br>
+
+            <button class="completeGoal">Complete</button>
+
+        </div>
+
+        <hr>
+
+        <div class="goal-item">
+
+            <p>Win Coding Challenge</p>
+
+            <div class="progress-container">
+                <div class="progress-bar" style="width:45%">
+                    45%
+                </div>
+            </div>
+
+            <small>Deadline: 30/07/2026</small>
+
+            <br><br>
+
+            <button class="completeGoal">Complete</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Stats -->
+<div class="card">
+
+    <h3> Goal Statistics</h3>
+
+    <p>Total Goals</p>
+    <h2 id="totalGoals">2</h2>
+
+    <br>
+
+    <p>Completed Goals</p>
+    <h2 id="completedGoals">0</h2>
+
+    <br>
+
+    <p>Success Rate</p>
+
+    <div class="progress-container">
+        <div class="progress-bar" id="goalSuccessBar" style="width:0%">
+            0%
+        </div>
+    </div>
+
+</div>
+
+</section>
+
+<footer>
+    <p>
+        Discipline creates results.
+    </p>
+</footer>
+
+<script src="./main.js"></script>
+<script src="./goals.js"></script>
+
+</body>
+</html>

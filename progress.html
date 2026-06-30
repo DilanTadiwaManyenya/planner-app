@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soldier Planner | Progress</title>
+    <link rel="stylesheet" href="./plan.css">
+</head>
+<body>
+
+<header>
+
+    <div class="logo">
+        <h1> Soldier Planner</h1>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="./profile.html">Profile</a></li>
+            <li><a href="./todayschedule.html">Today's Schedule</a></li>
+            <li><a href="./goals.html">Goals</a></li>
+            <li><a href="./events.html">Events</a></li>
+            <li><a href="./progress.html">Progress</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<section class="hero">
+
+    <div class="hero-text">
+
+        <h2>Progress Dashboard</h2>
+
+        <p>
+            Track everything. Improve daily.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="features">
+
+<!-- Overall Progress -->
+<div class="card">
+
+    <h3> Overall Progress</h3>
+
+    <div class="progress-container">
+        <div class="progress-bar" id="overallProgress" style="width:72%">
+            72%
+        </div>
+    </div>
+
+    <br>
+
+    <p>Mission Completion Rate</p>
+
+</div>
+
+<!-- Task Stats -->
+<div class="card">
+
+    <h3> Tasks Summary</h3>
+
+    <p>Total Tasks</p>
+    <h2 id="totalTasks">12</h2>
+
+    <br>
+
+    <p>Completed Tasks</p>
+    <h2 id="completedTasks">8</h2>
+
+    <br>
+
+    <p>Remaining Tasks</p>
+    <h2 id="remainingTasks">4</h2>
+
+</div>
+
+<!-- Goals Stats -->
+<div class="card">
+
+    <h3> Goals Performance</h3>
+
+    <p>Total Goals</p>
+    <h2 id="totalGoals">5</h2>
+
+    <br>
+
+    <p>Completed Goals</p>
+    <h2 id="completedGoals">2</h2>
+
+    <br>
+
+    <p>Success Rate</p>
+
+    <div class="progress-container">
+        <div class="progress-bar" id="goalRate" style="width:40%">
+            40%
+        </div>
+    </div>
+
+</div>
+
+<!-- Events Stats -->
+<div class="card">
+
+    <h3> Events Overview</h3>
+
+    <p>Total Events</p>
+    <h2 id="totalEvents">3</h2>
+
+    <br>
+
+    <p>Upcoming Events</p>
+    <h2 id="upcomingEvents">2</h2>
+
+    <br>
+
+    <p>Readiness Level</p>
+
+    <div class="progress-container">
+        <div class="progress-bar" id="readinessLevel" style="width:65%">
+            65%
+        </div>
+    </div>
+
+</div>
+
+<!-- Motivation -->
+<div class="card">
+
+    <h3> Motivation</h3>
+
+    <p id="motivationQuote">
+        Discipline is the bridge between goals and achievement.
+    </p>
+
+    <br>
+
+    <button id="refreshQuoteBtn">
+        New Quote
+    </button>
+
+</div>
+
+<!-- Quick Actions -->
+<div class="card">
+
+    <h3> Quick Actions</h3>
+
+    <button onclick="location.href='todayschedule.html'">
+        View Schedule
+    </button>
+
+    <button onclick="location.href='goals.html'">
+        Manage Goals
+    </button>
+
+    <button onclick="location.href='events.html'">
+        View Events
+    </button>
+
+</div>
+
+</section>
+
+<footer>
+    <p>
+        Soldier Planner 
+        <br>
+        Aiming High 
+    </p>
+</footer>
+
+<script src="./main.js"></script>
+<script src="./progress.js"></script>
+
+</body>
+</html>
